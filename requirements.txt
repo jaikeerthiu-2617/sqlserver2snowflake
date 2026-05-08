@@ -1,0 +1,14 @@
+# Core CLI, dbt, and database connectivity
+dbt-snowflake==1.11.4
+langgraph==1.1.10
+pyodbc==5.3.0
+PyYAML==6.0.3
+requests==2.33.1
+snowflake-connector-python==4.4.0
+
+# Optional LLM review and auto-fix helpers
+google-genai==1.74.0
+
+# Optional local fix-memory cache, installed only if you want vector memory:
+# qdrant-client==1.17.1
+# sentence-transformers==5.4.1

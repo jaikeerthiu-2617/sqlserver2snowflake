@@ -1,0 +1,55 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.dbt/
+profiles.yml
+
+# Python environment and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# dbt generated artifacts
+dbt_project/logs/
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/.user.yml
+
+# Runtime logs and reports
+logs/
+*.log
+
+# Local agent/vector memory
+.agent_memory/
+qdrant_storage/
+agent/qdrant_storage/
+
+# Local Airflow/Astro runtime files
+airflow-webserver.pid
+airflow.cfg
+airflow.db
+.astro/
+astro/
+webserver_config.py
+airflow/airflow_dags/
+
+# Removed UI/deployment scaffold should stay out if regenerated locally
+webapp/
+render.yaml
+Dockerfile
+.dockerignore
+packages.txt
+airflow_settings.yaml
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
